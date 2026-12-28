@@ -199,6 +199,16 @@ const Footer = () => {
                   Student Guide to Choosing an Education Agent
                 </a>
               </li>
+              <li>
+                <a
+                  href="/Consent%20%26%20Representation%20Form.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white hover:text-white transition-colors duration-200 text-sm"
+                >
+                  Consent &amp; Representation Form
+                </a>
+              </li>
             </ul>
           </div>
 
